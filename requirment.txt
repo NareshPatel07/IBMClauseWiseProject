@@ -1,0 +1,9 @@
+streamlit
+python-dotenv
+requests
+pdfplumber
+python-docx
+transformers
+torch
+pillow
+pydantic
